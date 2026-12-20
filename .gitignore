@@ -16,3 +16,6 @@ events.db-journal
 datos/error/
 
 *.pyc
+
+# Paquetes generados por build.sh
+dist/

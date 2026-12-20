@@ -1,0 +1,6 @@
+toga
+plyer
+watchdog
+email-validator
+python-dateutil
+pytest
